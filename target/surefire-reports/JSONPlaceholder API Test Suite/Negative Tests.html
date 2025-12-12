@@ -1,0 +1,170 @@
+<html>
+<head>
+<title>TestNG:  Negative Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Negative Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>18/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 13 03:14:59 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>10 seconds (10661 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testArrayInsteadOfObject()'><b>testArrayInsteadOfObject</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Array instead of object in request</td>
+<td></td>
+<td>2</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testSpecialCharactersInQueryParam()'><b>testSpecialCharactersInQueryParam</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Special characters in query parameter</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testStringNumberValue()'><b>testStringNumberValue</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - String value that looks like number</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testPutWithIncompleteData()'><b>testPutWithIncompleteData</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - PUT with incomplete data</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testGetNonExistentUserReturns404()'><b>testGetNonExistentUserReturns404</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Request non-existent user returns 404</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testInvalidQueryParameter()'><b>testInvalidQueryParameter</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Invalid query parameter</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testExtremelyLongStringValue()'><b>testExtremelyLongStringValue</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Extremely long string value</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testNegativeUserIdReturns404()'><b>testNegativeUserIdReturns404</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Negative user ID returns 404</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testInvalidUserIdFormat()'><b>testInvalidUserIdFormat</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Invalid user ID parameter returns 404</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testDeleteNonExistentUser()'><b>testDeleteNonExistentUser</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - DELETE non-existent user</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testMalformedJson()'><b>testMalformedJson</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Malformed JSON in request body</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testVeryLargeUserId()'><b>testVeryLargeUserId</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Very large user ID</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testEmptyJsonObject()'><b>testEmptyJsonObject</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Empty JSON object in POST</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testNestedObjectWithInvalidTypes()'><b>testNestedObjectWithInvalidTypes</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Nested object with invalid types</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testDuplicateFieldNames()'><b>testDuplicateFieldNames</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Duplicate field names in JSON</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testInvalidDataTypeBoolean()'><b>testInvalidDataTypeBoolean</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Send boolean instead of string</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testInvalidDataTypeNumberForEmail()'><b>testInvalidDataTypeNumberForEmail</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Send number instead of string for email</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.negative.UserNegativeTests.testNullRequestBody()'><b>testNullRequestBody</b><br>Test class: com.jsonplaceholder.tests.negative.UserNegativeTests<br>Test method: Negative Test - Send null as request body</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309</td></tr>
+</table><p>
+</body>
+</html>

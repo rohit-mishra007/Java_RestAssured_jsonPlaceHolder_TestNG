@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="50" passed="50" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-13T03:14:59 IST" name="JSONPlaceholder API Test Suite" finished-at="2025-12-13T03:15:11 IST" duration-ms="11854">
+    <groups>
+    </groups>
+    <test started-at="2025-12-13T03:14:59 IST" name="Positive Tests" finished-at="2025-12-13T03:15:07 IST" duration-ms="8079">
+      <class name="com.jsonplaceholder.tests.positive.UserPositiveTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:14:59 IST" name="setUp" finished-at="2025-12-13T03:15:00 IST" duration-ms="713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateNewUser()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:00 IST" name="testCreateNewUser" description="Verify POST endpoint creates new user successfully" finished-at="2025-12-13T03:15:02 IST" duration-ms="2797" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateNewUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:02 IST" name="tearDown" finished-at="2025-12-13T03:15:02 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testDeleteUser()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:02 IST" name="testDeleteUser" description="Verify DELETE endpoint removes user" finished-at="2025-12-13T03:15:03 IST" duration-ms="972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteUser -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:02 IST" name="setUp" finished-at="2025-12-13T03:15:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testGetAllUsers()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:03 IST" name="testGetAllUsers" description="Verify API connectivity - Retrieve all users" finished-at="2025-12-13T03:15:04 IST" duration-ms="201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetAllUsers -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:03 IST" name="setUp" finished-at="2025-12-13T03:15:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:03 IST" name="tearDown" finished-at="2025-12-13T03:15:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testGetNestedTodosForUser()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="testGetNestedTodosForUser" description="Verify nested /todos endpoint returns valid data for user" finished-at="2025-12-13T03:15:04 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetNestedTodosForUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testGetSingleUserJsonValid()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="testGetSingleUserJsonValid" description="Verify JSON schema validity - Get single user" finished-at="2025-12-13T03:15:04 IST" duration-ms="228" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetSingleUserJsonValid -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testGetTodosWithQueryParam()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="testGetTodosWithQueryParam" description="Verify query parameter filtering - Get todos by userId" finished-at="2025-12-13T03:15:04 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetTodosWithQueryParam -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testGetUserById()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="testGetUserById" description="Verify GET endpoint with user filter returns valid data" finished-at="2025-12-13T03:15:04 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserById -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testGetUserWithNestedAddressData()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:04 IST" name="testGetUserWithNestedAddressData" description="Positive Test - Verify nested Address data" finished-at="2025-12-13T03:15:05 IST" duration-ms="359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserWithNestedAddressData -->
+        <test-method signature="testGetUserWithNestedCompanyData()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="testGetUserWithNestedCompanyData" description="Positive Test - Verify nested Company data" finished-at="2025-12-13T03:15:05 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserWithNestedCompanyData -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testGetUserWithNestedGeoData()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="testGetUserWithNestedGeoData" description="Positive Test - Verify nested Geo data within Address" finished-at="2025-12-13T03:15:05 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetUserWithNestedGeoData -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMultipleUsersHaveValidNestedStructures()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="testMultipleUsersHaveValidNestedStructures" description="Verify multiple users can be retrieved and contain valid nested structures" finished-at="2025-12-13T03:15:05 IST" duration-ms="200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleUsersHaveValidNestedStructures -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testResponseTimeAcceptable()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="testResponseTimeAcceptable" description="Verify response time is acceptable" finished-at="2025-12-13T03:15:05 IST" duration-ms="212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testResponseTimeAcceptable -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUpdateUserWithPatch()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="testUpdateUserWithPatch" description="Verify PATCH endpoint partially updates user" finished-at="2025-12-13T03:15:06 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserWithPatch -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testUpdateUserWithPut()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:06 IST" name="testUpdateUserWithPut" description="Verify PUT endpoint updates user successfully" finished-at="2025-12-13T03:15:07 IST" duration-ms="894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUpdateUserWithPut -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:06 IST" name="setUp" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:06 IST" name="tearDown" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.positive.UserPositiveTests@29626d54]" started-at="2025-12-13T03:15:07 IST" name="tearDown" finished-at="2025-12-13T03:15:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jsonplaceholder.tests.positive.UserPositiveTests -->
+    </test> <!-- Positive Tests -->
+    <test started-at="2025-12-13T03:14:59 IST" name="Negative Tests" finished-at="2025-12-13T03:15:09 IST" duration-ms="10661">
+      <class name="com.jsonplaceholder.tests.negative.UserNegativeTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:14:59 IST" name="setUp" finished-at="2025-12-13T03:15:00 IST" duration-ms="713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testArrayInsteadOfObject()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:00 IST" name="testArrayInsteadOfObject" description="Negative Test - Array instead of object in request" finished-at="2025-12-13T03:15:02 IST" duration-ms="2936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testArrayInsteadOfObject -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:02 IST" name="tearDown" finished-at="2025-12-13T03:15:02 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:02 IST" name="setUp" finished-at="2025-12-13T03:15:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDeleteNonExistentUser()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:02 IST" name="testDeleteNonExistentUser" description="Negative Test - DELETE non-existent user" finished-at="2025-12-13T03:15:03 IST" duration-ms="952" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDeleteNonExistentUser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:03 IST" name="tearDown" finished-at="2025-12-13T03:15:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testDuplicateFieldNames()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:03 IST" name="testDuplicateFieldNames" description="Negative Test - Duplicate field names in JSON" finished-at="2025-12-13T03:15:04 IST" duration-ms="455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDuplicateFieldNames -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:03 IST" name="setUp" finished-at="2025-12-13T03:15:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testEmptyJsonObject()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:04 IST" name="testEmptyJsonObject" description="Negative Test - Empty JSON object in POST" finished-at="2025-12-13T03:15:05 IST" duration-ms="897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyJsonObject -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testExtremelyLongStringValue()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="testExtremelyLongStringValue" description="Negative Test - Extremely long string value" finished-at="2025-12-13T03:15:05 IST" duration-ms="484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testExtremelyLongStringValue -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testGetNonExistentUserReturns404()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="testGetNonExistentUserReturns404" description="Negative Test - Request non-existent user returns 404" finished-at="2025-12-13T03:15:05 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testGetNonExistentUserReturns404 -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testInvalidDataTypeBoolean()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="testInvalidDataTypeBoolean" description="Negative Test - Send boolean instead of string" finished-at="2025-12-13T03:15:06 IST" duration-ms="430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidDataTypeBoolean -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidDataTypeNumberForEmail()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="testInvalidDataTypeNumberForEmail" description="Negative Test - Send number instead of string for email" finished-at="2025-12-13T03:15:06 IST" duration-ms="416" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidDataTypeNumberForEmail -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="setUp" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="tearDown" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testInvalidQueryParameter()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="testInvalidQueryParameter" description="Negative Test - Invalid query parameter" finished-at="2025-12-13T03:15:06 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidQueryParameter -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="setUp" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="tearDown" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testInvalidUserIdFormat()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="testInvalidUserIdFormat" description="Negative Test - Invalid user ID parameter returns 404" finished-at="2025-12-13T03:15:07 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidUserIdFormat -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="tearDown" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:06 IST" name="setUp" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="tearDown" finished-at="2025-12-13T03:15:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="setUp" finished-at="2025-12-13T03:15:07 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testMalformedJson()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="testMalformedJson" description="Negative Test - Malformed JSON in request body" finished-at="2025-12-13T03:15:07 IST" duration-ms="426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMalformedJson -->
+        <test-method signature="testNegativeUserIdReturns404()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="testNegativeUserIdReturns404" description="Negative Test - Negative user ID returns 404" finished-at="2025-12-13T03:15:07 IST" duration-ms="207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNegativeUserIdReturns404 -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="setUp" finished-at="2025-12-13T03:15:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="tearDown" finished-at="2025-12-13T03:15:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="tearDown" finished-at="2025-12-13T03:15:07 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="setUp" finished-at="2025-12-13T03:15:07 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testNestedObjectWithInvalidTypes()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:07 IST" name="testNestedObjectWithInvalidTypes" description="Negative Test - Nested object with invalid types" finished-at="2025-12-13T03:15:08 IST" duration-ms="445" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNestedObjectWithInvalidTypes -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:08 IST" name="tearDown" finished-at="2025-12-13T03:15:08 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:08 IST" name="setUp" finished-at="2025-12-13T03:15:08 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testNullRequestBody()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:08 IST" name="testNullRequestBody" description="Negative Test - Send null as request body" finished-at="2025-12-13T03:15:08 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNullRequestBody -->
+        <test-method signature="testPutWithIncompleteData()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:08 IST" name="testPutWithIncompleteData" description="Negative Test - PUT with incomplete data" finished-at="2025-12-13T03:15:09 IST" duration-ms="398" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPutWithIncompleteData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:08 IST" name="tearDown" finished-at="2025-12-13T03:15:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:08 IST" name="setUp" finished-at="2025-12-13T03:15:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSpecialCharactersInQueryParam()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="testSpecialCharactersInQueryParam" description="Negative Test - Special characters in query parameter" finished-at="2025-12-13T03:15:09 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSpecialCharactersInQueryParam -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="setUp" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="tearDown" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="tearDown" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testStringNumberValue()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="testStringNumberValue" description="Negative Test - String value that looks like number" finished-at="2025-12-13T03:15:09 IST" duration-ms="441" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testStringNumberValue -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="setUp" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testVeryLargeUserId()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="testVeryLargeUserId" description="Negative Test - Very large user ID" finished-at="2025-12-13T03:15:09 IST" duration-ms="195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVeryLargeUserId -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="setUp" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="tearDown" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.negative.UserNegativeTests@3ce1e309]" started-at="2025-12-13T03:15:09 IST" name="tearDown" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jsonplaceholder.tests.negative.UserNegativeTests -->
+    </test> <!-- Negative Tests -->
+    <test started-at="2025-12-13T03:14:59 IST" name="Edge Case Tests" finished-at="2025-12-13T03:15:11 IST" duration-ms="11854">
+      <class name="com.jsonplaceholder.tests.edge.UserEdgeCaseTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:14:59 IST" name="setUp" finished-at="2025-12-13T03:15:00 IST" duration-ms="713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserMissingRequiredFields()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:00 IST" name="testCreateUserMissingRequiredFields" description="Edge Case - Create user with missing required fields" finished-at="2025-12-13T03:15:02 IST" duration-ms="2944" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserMissingRequiredFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:02 IST" name="tearDown" finished-at="2025-12-13T03:15:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:02 IST" name="setUp" finished-at="2025-12-13T03:15:02 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserWithDecimalId()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:02 IST" name="testCreateUserWithDecimalId" description="Edge Case - Create user with decimal number in numeric field" finished-at="2025-12-13T03:15:03 IST" duration-ms="479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithDecimalId -->
+        <test-method signature="testCreateUserWithEmojisInName()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:03 IST" name="testCreateUserWithEmojisInName" description="Edge Case - Create user with emojis in name" finished-at="2025-12-13T03:15:03 IST" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithEmojisInName -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:03 IST" name="setUp" finished-at="2025-12-13T03:15:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:03 IST" name="tearDown" finished-at="2025-12-13T03:15:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:03 IST" name="tearDown" finished-at="2025-12-13T03:15:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:03 IST" name="setUp" finished-at="2025-12-13T03:15:03 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserWithEmptyGeoFields()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:03 IST" name="testCreateUserWithEmptyGeoFields" description="Edge Case - Create user with empty nested geo fields" finished-at="2025-12-13T03:15:04 IST" duration-ms="449" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithEmptyGeoFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testCreateUserWithEmptyStringFields()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:04 IST" name="testCreateUserWithEmptyStringFields" description="Edge Case - Create user with empty string fields" finished-at="2025-12-13T03:15:04 IST" duration-ms="459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithEmptyStringFields -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:04 IST" name="tearDown" finished-at="2025-12-13T03:15:04 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testCreateUserWithHtmlScriptTags()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:04 IST" name="testCreateUserWithHtmlScriptTags" description="Edge Case - Create user with HTML/Script tags in name" finished-at="2025-12-13T03:15:05 IST" duration-ms="1089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithHtmlScriptTags -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:04 IST" name="setUp" finished-at="2025-12-13T03:15:04 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:05 IST" name="tearDown" finished-at="2025-12-13T03:15:05 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:05 IST" name="setUp" finished-at="2025-12-13T03:15:05 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserWithNestedNullObjects()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:05 IST" name="testCreateUserWithNestedNullObjects" description="Edge Case - Create user with nested null objects" finished-at="2025-12-13T03:15:06 IST" duration-ms="920" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithNestedNullObjects -->
+        <test-method signature="testCreateUserWithNullAddress()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:06 IST" name="testCreateUserWithNullAddress" description="Edge Case - Create user with null nested address" finished-at="2025-12-13T03:15:07 IST" duration-ms="432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithNullAddress -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:06 IST" name="tearDown" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:06 IST" name="setUp" finished-at="2025-12-13T03:15:06 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:07 IST" name="tearDown" finished-at="2025-12-13T03:15:07 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testCreateUserWithSpecialCharacters()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:07 IST" name="testCreateUserWithSpecialCharacters" description="Edge Case - Create user with special characters and symbols" finished-at="2025-12-13T03:15:07 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithSpecialCharacters -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:07 IST" name="setUp" finished-at="2025-12-13T03:15:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserWithSqlInjection()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:07 IST" name="testCreateUserWithSqlInjection" description="Edge Case - Create user with SQL injection attempt in name" finished-at="2025-12-13T03:15:08 IST" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithSqlInjection -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:07 IST" name="tearDown" finished-at="2025-12-13T03:15:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:07 IST" name="setUp" finished-at="2025-12-13T03:15:07 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserWithUnicodeCharacters()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:08 IST" name="testCreateUserWithUnicodeCharacters" description="Edge Case - Create user with Unicode characters" finished-at="2025-12-13T03:15:08 IST" duration-ms="434" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithUnicodeCharacters -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:08 IST" name="setUp" finished-at="2025-12-13T03:15:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:08 IST" name="tearDown" finished-at="2025-12-13T03:15:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testCreateUserWithVeryLongStrings()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:08 IST" name="testCreateUserWithVeryLongStrings" description="Edge Case - Create user with very long string values" finished-at="2025-12-13T03:15:09 IST" duration-ms="848" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithVeryLongStrings -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:08 IST" name="tearDown" finished-at="2025-12-13T03:15:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:08 IST" name="setUp" finished-at="2025-12-13T03:15:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:09 IST" name="tearDown" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testCreateUserWithWhitespaceInFields()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:09 IST" name="testCreateUserWithWhitespaceInFields" description="Edge Case - Create user with whitespace in fields" finished-at="2025-12-13T03:15:09 IST" duration-ms="409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithWhitespaceInFields -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:09 IST" name="setUp" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCreateUserWithZeroPaddedId()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:09 IST" name="testCreateUserWithZeroPaddedId" description="Edge Case - Create user with zero-padded numeric ID" finished-at="2025-12-13T03:15:10 IST" duration-ms="408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCreateUserWithZeroPaddedId -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:09 IST" name="tearDown" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:09 IST" name="setUp" finished-at="2025-12-13T03:15:09 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testQueryWithMultipleParameterValues()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="testQueryWithMultipleParameterValues" description="Edge Case - Query with multiple values for same parameter" finished-at="2025-12-13T03:15:10 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQueryWithMultipleParameterValues -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="tearDown" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="setUp" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="tearDown" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="testQueryWithNegativeUserId()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="testQueryWithNegativeUserId" description="Edge Case - Query with negative userId" finished-at="2025-12-13T03:15:10 IST" duration-ms="263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQueryWithNegativeUserId -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="setUp" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testQueryWithZeroUserId()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="testQueryWithZeroUserId" description="Edge Case - Query with zero as userId" finished-at="2025-12-13T03:15:10 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testQueryWithZeroUserId -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="tearDown" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="setUp" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUser1CompleteNestedStructure()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="testUser1CompleteNestedStructure" description="Edge Case - Retrieve user 1 and verify all nested structures are present" finished-at="2025-12-13T03:15:11 IST" duration-ms="183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUser1CompleteNestedStructure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="tearDown" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:10 IST" name="setUp" finished-at="2025-12-13T03:15:10 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7]" started-at="2025-12-13T03:15:11 IST" name="tearDown" finished-at="2025-12-13T03:15:11 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.jsonplaceholder.tests.edge.UserEdgeCaseTests -->
+    </test> <!-- Edge Case Tests -->
+  </suite> <!-- JSONPlaceholder API Test Suite -->
+</testng-results>

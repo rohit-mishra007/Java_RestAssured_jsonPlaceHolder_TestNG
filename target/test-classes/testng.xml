@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="JSONPlaceholder API Test Suite" verbose="2" parallel="tests" thread-count="3">
+    
+    <test name="Positive Tests" enabled="true">
+        <classes>
+            <class name="com.jsonplaceholder.tests.positive.UserPositiveTests"/>
+        </classes>
+    </test>
+
+    <test name="Negative Tests" enabled="true">
+        <classes>
+            <class name="com.jsonplaceholder.tests.negative.UserNegativeTests"/>
+        </classes>
+    </test>
+
+    <test name="Edge Case Tests" enabled="true">
+        <classes>
+            <class name="com.jsonplaceholder.tests.edge.UserEdgeCaseTests"/>
+        </classes>
+    </test>
+
+</suite>

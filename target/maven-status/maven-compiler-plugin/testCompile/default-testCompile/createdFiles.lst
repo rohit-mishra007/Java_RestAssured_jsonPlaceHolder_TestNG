@@ -1,0 +1,14 @@
+com\jsonplaceholder\pojo\Address.class
+com\jsonplaceholder\utils\RestAssuredSetup.class
+com\jsonplaceholder\pojo\Company.class
+com\jsonplaceholder\utils\TestDataBuilder.class
+com\jsonplaceholder\tests\positive\UserPositiveTests.class
+com\jsonplaceholder\config\ApiConfig.class
+com\jsonplaceholder\pojo\User.class
+com\jsonplaceholder\tests\base\BaseTest.class
+com\jsonplaceholder\tests\edge\UserEdgeCaseTests.class
+com\jsonplaceholder\pojo\Geo.class
+com\jsonplaceholder\tests\negative\UserNegativeTests.class
+com\jsonplaceholder\pojo\Todo.class
+com\jsonplaceholder\tests\TestExecutionListener.class
+com\jsonplaceholder\utils\ResponseValidator.class

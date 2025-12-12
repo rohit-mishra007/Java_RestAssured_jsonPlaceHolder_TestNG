@@ -1,0 +1,170 @@
+<html>
+<head>
+<title>TestNG:  Edge Case Tests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Edge Case Tests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>18/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 13 03:14:59 IST 2025</td>
+</tr>
+<tr><td>Total time:</td><td>11 seconds (11854 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testQueryWithMultipleParameterValues()'><b>testQueryWithMultipleParameterValues</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Query with multiple values for same parameter</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testUser1CompleteNestedStructure()'><b>testUser1CompleteNestedStructure</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Retrieve user 1 and verify all nested structures are present</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testQueryWithZeroUserId()'><b>testQueryWithZeroUserId</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Query with zero as userId</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithWhitespaceInFields()'><b>testCreateUserWithWhitespaceInFields</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with whitespace in fields</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithZeroPaddedId()'><b>testCreateUserWithZeroPaddedId</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with zero-padded numeric ID</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithEmptyGeoFields()'><b>testCreateUserWithEmptyGeoFields</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with empty nested geo fields</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithSqlInjection()'><b>testCreateUserWithSqlInjection</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with SQL injection attempt in name</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithNestedNullObjects()'><b>testCreateUserWithNestedNullObjects</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with nested null objects</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithEmojisInName()'><b>testCreateUserWithEmojisInName</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with emojis in name</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithEmptyStringFields()'><b>testCreateUserWithEmptyStringFields</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with empty string fields</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithDecimalId()'><b>testCreateUserWithDecimalId</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with decimal number in numeric field</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithUnicodeCharacters()'><b>testCreateUserWithUnicodeCharacters</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with Unicode characters</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithHtmlScriptTags()'><b>testCreateUserWithHtmlScriptTags</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with HTML/Script tags in name</td>
+<td></td>
+<td>1</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithNullAddress()'><b>testCreateUserWithNullAddress</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with null nested address</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithSpecialCharacters()'><b>testCreateUserWithSpecialCharacters</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with special characters and symbols</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testQueryWithNegativeUserId()'><b>testQueryWithNegativeUserId</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Query with negative userId</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserWithVeryLongStrings()'><b>testCreateUserWithVeryLongStrings</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with very long string values</td>
+<td></td>
+<td>0</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+<tr>
+<td title='com.jsonplaceholder.tests.edge.UserEdgeCaseTests.testCreateUserMissingRequiredFields()'><b>testCreateUserMissingRequiredFields</b><br>Test class: com.jsonplaceholder.tests.edge.UserEdgeCaseTests<br>Test method: Edge Case - Create user with missing required fields</td>
+<td></td>
+<td>2</td>
+<td>com.jsonplaceholder.tests.edge.UserEdgeCaseTests@a514af7</td></tr>
+</table><p>
+</body>
+</html>
